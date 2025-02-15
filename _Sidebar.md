@@ -7,3 +7,4 @@
 - 📜 [Security](Security)
   - [Authentication](Security%20Authentication)
   - [OWASP](Security%20OWASP)
+- [Model Training and Deployment](Model%20Training%20and%20Deployment)

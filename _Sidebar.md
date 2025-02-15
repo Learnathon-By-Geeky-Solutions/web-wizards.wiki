@@ -1,4 +1,4 @@
 ### Security
 
 - [Home](Home)
-- [Git and GitHub] (git and GitHub)
+- [Git and GitHub] (Git and GitHub)

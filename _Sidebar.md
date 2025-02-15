@@ -1,7 +1,8 @@
 ## Development Tools
 -[Git and GitHub](Git%20and%20Github)
 
-## Development Tecnhiques
+## Development Techniques
+-[Conventions](conventions)
 
 
 ## Security

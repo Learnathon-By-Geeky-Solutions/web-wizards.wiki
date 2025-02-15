@@ -5,5 +5,5 @@
 - 🏫 [Development Techniques](Development%20Techniques)
   - ✅ [Sonar Cloud](Sonar-Cloud)
 - 📜 [Security](Security)
-  - [Authentication](Security/Authentication)
-  - [OWASP](Security/OWASP)
+  - [Authentication](Security%20Authentication)
+  - [OWASP](Security%20OWASP)

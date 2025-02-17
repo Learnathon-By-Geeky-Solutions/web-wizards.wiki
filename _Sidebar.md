@@ -8,4 +8,5 @@
 - 📜 [Security](Security)
   - [Authentication](Security%20Authentication)
   - [OWASP](Security%20OWASP)
+- [Testing and Debugging](Testing%20and%20Debugging)
 - [Model Training and Deployment](Model%20Training%20and%20Deployment)

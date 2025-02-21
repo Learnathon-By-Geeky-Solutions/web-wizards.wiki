@@ -6,6 +6,13 @@ This document provides guidelines to help maintain a clear and efficient workflo
 
 ***
 ## Branch Naming Conventions
+
+| Branch Type | Format | Branch Origin | Description |
+|-------------|--------|---------------|-------------|
+| **Main** | `main` | default | Primary branch with stable and tested code containing production ready code |
+| **Development** | `dev` | `main` | Active branch for Ongoing Development |
+| **Feature** | `feature/<project-directory>-<short-description>` | `dev` | For developing new features or enhancements specific to a project directory|
+
 ***
 ## Commit Messages
 Follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/#specification) specification for writing commit messages:

@@ -1,6 +1,6 @@
 # 🚀 Welcome to the Web Wizards Wiki! 🎩✨
 
-Welcome to the official documentation for **Web Wizards**, a project by [Learnathon-By-Geeky-Solutions](https://github.com/Learnathon-By-Geeky-Solutions).
+Welcome to the official documentation for **Web Wizards**
 
 ## 🌟 About the Project
 

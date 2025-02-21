@@ -13,9 +13,9 @@ This document provides guidelines to help maintain a clear and efficient workflo
 | **Development** | `dev` | `main` | Active branch for Ongoing Development |
 | **Feature** | `feature/<project-directory>-<short-description>` | `dev` | For developing new features or enhancements specific to a project directory|
 | **Bugfix**   | `bugfix/<project-directory>-<short-description>` | `dev` | Fixing a bug found in development | Fixes identified before release |
-| **Hotfix**   | `hotfix/<user>/<project-directory>-<short-description>` | `main` | Urgent bug fixes in production | Used for critical fixes, merged back to `dev` |
+| **Hotfix**   | `hotfix/<project-directory>-<short-description>` | `main` | Urgent bug fixes in production | Used for critical fixes, merged back to `dev` |
 | **Release**  | `release/<version>` | `dev` | Preparing a new release version | Final testing before merging to `main` |
-| **Experimental** | `experimental/<user>/<short-description>` | `dev` | Testing new ideas or experimental features | May never be merged, used for trials |
+| **Experimental** | `experimental/<short-description>` | `dev` | Testing new ideas or experimental features | May never be merged, used for trials |
 | **Chore**  | `chore/<short-description>` | `dev` | Small maintenance tasks | Code refactoring, minor fixes, CI/CD updates |
 
 ***

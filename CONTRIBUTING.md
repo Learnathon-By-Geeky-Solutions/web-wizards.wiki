@@ -8,5 +8,29 @@ This document provides guidelines to help maintain a clear and efficient workflo
 ## Branch Naming Conventions
 ***
 ## Commit Messages
+Follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/#specification) specification for writing commit messages:
+
+### Format 
+```
+<type>(<scope>): <subject>
+<body>
+<footer>
+```
+### Types
+- feat: A new feature.
+- fix: A bug fix.
+- docs: Documentation updates.
+- style: Code style changes (formatting, no code logic changes).
+- refactor: Code refactoring (neither a fix nor a feature).
+- test: Adding or updating tests.
+- chore: Maintenance tasks (build processes, dependency updates).
+
+### Scopes
+- api
+### Examples
+- feat(api)!: send an email to the customer when a product is shipped
+- docs: correct spelling of CHANGELOG
+- style: remove empty line
+
 ***
 ## Pull Request Guidelines

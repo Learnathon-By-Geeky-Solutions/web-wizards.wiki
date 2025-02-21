@@ -6,7 +6,6 @@ Welcome to the official documentation for **Web Wizards**, a project by [Learnat
 
 
 🔹 **Repository:** [Web Wizards GitHub Repo](https://github.com/Learnathon-By-Geeky-Solutions/web-wizards)  
-🔹 **Maintainers:** [Geeky Solutions Team](https://github.com/Learnathon-By-Geeky-Solutions)  
 
 ---
 
